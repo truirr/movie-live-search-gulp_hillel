@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Movie Live Search</title>
+  <link rel="stylesheet" href="./css/style.min.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Movie Live Search</h1>
+    <p class="subtitle">Пошук фільмів у реальному часі</p>
+
+    <div class="search-box">
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Введіть назву фільму..."
+        autocomplete="off"
+      />
+    </div>
+
+    <div id="statusMessage" class="status-message">
+      Почніть вводити назву фільму...
+    </div>
+
+    <div id="results" class="results"></div>
+  </div>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>
